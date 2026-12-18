@@ -1,0 +1,331 @@
+html{
+    scroll-behavior: smooth;
+}
+
+h1{
+    text-align: center;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #161813;
+    overflow-x: hidden;
+}
+
+.navbar{
+    position: static;
+    top: 0;
+    left: 0;
+    z-index: 9;
+    width: 100%;
+    height: 100px;
+    padding: 5px 0vw;
+}
+
+.navbar.bg{
+    background: #161813;
+}
+
+.links-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+
+.logo{
+    height: 50px;
+    margin-top: 10px;
+}
+
+.link-item a{
+    color: #fff;
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+}
+
+link-item:hover{
+transform: scale(1.2);
+}
+
+.hero-section{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.hero-section-title{
+    font-family: "Roboto Slab" serif;
+    font-weight: 300;
+    font-size: 80px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.hero-section-sub-heading{
+    text-align: center;
+    text-transform: capitalize;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.scroll-down-icon{
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    animation: down ease 1s infinite;
+}
+
+@keyframes down{
+    from { bottom: 10% }
+    to { bottom: 8% }
+}
+
+.background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.background-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.background::before, .background::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 50%;
+}
+
+.background::before{
+    top: 0;
+    bottom: 0;
+    background: var(--gradient-top);
+}
+
+.background::after{
+    bottom: 0;
+    background: var(--gradient-bottom);
+}
+
+.grid-slider{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.grid-item{
+    width: 100%;
+    height: 100%;
+    background: #000;
+    opacity: 1;
+    transition: .5s;
+}
+
+.grid-item.hide{
+    opacity: 0;
+}
+
+/*expore section*/
+
+.explore-section{
+    position: relative;
+    width: 100%;
+    padding: 80px 10vw;
+    color: #fff;
+}
+
+.section-title{
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.section-para{
+    width: 50%;
+    min-width: 300px;
+    display: block;
+    margin: 30px auto;
+    text-align: center;
+    line-height: 25px;
+    opacity: .6;
+}
+
+.image-row {
+  display: flex;        /* Aligns images in a row */
+  justify-content: center;
+  align-items: center;
+  gap: 16px;               /* Space between images */
+  flex-wrap: wrap;         /* Wraps images onto a new line on small screens */
+  padding: 20px;
+  /* Removes default browser margins around <figure> */
+  margin: 0; 
+  text-align: center;
+}
+
+.image-row img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;       /* Prevents image distortion */
+  border-radius: 8px;
+  margin-top: 0px;
+  display: block;           /* Removes extra bottom whitespace under images */
+}
+
+.image-row figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #faf8f8;
+  font-style: italic;
+}
+
+.beach-section{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin-top: -100px;
+    padding-top: 0;
+}
+
+.beach-section-title{
+    font-family: "Roboto Slab" serif;
+    font-weight: 300;
+    font-size: 80px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.beach-section-sub-heading{
+    text-align: center;
+    text-transform: capitalize;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.travel-section{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin-top: -100px;
+    padding-top: 0;
+}
+
+.travel-section-title{
+    font-family: "Roboto Slab" serif;
+    font-weight: 300;
+    font-size: 80px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.travel-section-sub-heading{
+    text-align: center;
+    text-transform: capitalize;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.image-container {
+  display: flex;
+    align-items: flex-start; /* Aligns content to the top; use 'center' to vertically center */
+    gap: 20px;                   /* Adds space between the stack and the text */
+
+}
+
+.image-stack {
+  display: flex;
+  flex-direction: column;    /* Stacks items vertically */
+  align-items: flex-start;   /* Aligns items to the left without stretching them */
+  gap: 20px;                 /* Adds space between each image */
+  width: fit-content;        /* Keeps the container only as wide as the images */
+  margin-top: -50px;              /* Optional: Adds some space above the stack */
+}
+
+.image-stack img {
+  width: 200px;              /* Set a consistent width (adjust as needed) */
+  height: auto;              /* Keeps the original aspect ratio */
+  display: block;            /* Removes extra bottom whitespace under images */
+}
+
+.text-content {
+ flex: 1;                    /* Allows the text content to grow and fill available space */
+  line-height: 1.6;          /* Improves readability */
+  color: #fff;               /* Text color */
+}
+
+.image-with-text {
+  display: flex;
+  align-items: center; /* Vertically centers the text next to the image (use 'flex-start' to align at the top) */
+  gap: 20px;           /* Adds clean spacing between the image and the text */
+  margin-bottom: 24px; /* Adds space below this block */
+}
+
+.image-with-text img {
+  width: 200px;        /* Set your desired image width */
+  height: auto;        /* Keeps the image from stretching */
+  flex-shrink: 0;      /* Prevents the image from squishing if there is a lot of text */
+}
+
+.hero-section-body-content{
+    font-family: "Roboto Slab" serif;
+    font-weight: 300;
+    font-size: 35px;
+    text-align: center;
+}
+
+.gimage-row {
+  display: flex;        /* Aligns images in a row */
+  justify-content: center;
+  align-items: center;
+  gap: 16px;               /* Space between images */
+  flex-wrap: wrap;         /* Wraps images onto a new line on small screens */
+  padding: 20px;
+  /* Removes default browser margins around <figure> */
+  margin: 0; 
+  text-align: center;
+}
+
+.gimage-row img {
+  width: 400px;
+  height: auto;
+  object-fit: cover;       /* Prevents image distortion */
+  border-radius: 8px;
+  margin-top: 0px;
+  display: block;           /* Removes extra bottom whitespace under images */
+}
+
+.gimage-row figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #faf8f8;
+  font-style: italic;
+}
